@@ -289,6 +289,10 @@ This repository lists some useful generic Actions to use in your Github workflow
 
 <img width="731" alt="Example" src="https://user-images.githubusercontent.com/22433243/114315936-ac0b4d00-9ad7-11eb-8841-4e61b75b44ed.png">
 
+[![shipvet Pre-Flight Gate](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/shipvet-pre-flight-gate.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/shipvet-pre-flight-gate.yml)
+
+[shipvet Pre-Flight Gate](https://github.com/marketplace/actions/shipvet-pre-flight-gate): Zero-dependency local-first GitHub Action that audits repositories offline for hardcoded secrets, 7-ecosystem dependency typosquatting, invisible BiDi prompt injections, Terraform/Kubernetes/Docker/GitHub Actions IaC flaws, OpenAPI specs, and copyleft licenses, publishing a Markdown Readiness Summary directly to `$GITHUB_STEP_SUMMARY`.
+
 [![Skip duplicate](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/skip-duplicate.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/skip-duplicate.yml)
 
 [Skip duplicate](https://github.com/marketplace/actions/skip-duplicate-actions): GitHub Action to skip duplicate workflow-runs (after merges, pull requests or similar), skip concurrent or parallel workflow-runs for things that you do not want to run twice, skip ignored paths to speedup documentation-changes or similar, skip if paths not changed for something like directory-specific tests, cancel outdated workflow-runs after branch-pushes.
