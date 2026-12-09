@@ -1,0 +1,16 @@
+name: Hemmingway LLM Benchmark
+
+on:
+  workflow_dispatch:
+
+jobs:
+  benchmark-llm:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Benchmark OpenAI-compatible LLM latency and throughput
+        uses: lukeckprobierts/hemmingway-bench-action@v1.0.2
+        with:
+          base-url: 'https://cloud.hemmingway.io/v1'
+          api-key: ${{ secrets.HEMMINGWAY_API_KEY }}
+          model: 'qwen4-35b'
+          runs: '3'
