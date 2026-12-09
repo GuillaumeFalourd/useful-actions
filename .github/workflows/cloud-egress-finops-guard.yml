@@ -1,0 +1,30 @@
+name: Cloud Egress & R2 2027 FinOps Guard
+
+# Zero-dependency MIT GitHub Action auditing Terraform/Infracost plans for AWS/GCP egress
+# and Cloudflare R2 2027 (+23.3%) storage pricing vs Backblaze B2 using exact-Fraction math.
+# Action: https://github.com/pjrpjr/cloud-egress-finops-guard
+
+on:
+  workflow_dispatch:
+    inputs:
+      egress-gb:
+        description: 'Monthly cloud egress volume in GB'
+        required: false
+        default: '50000'
+      storage-gb:
+        description: 'Stored object volume in GB'
+        required: false
+        default: '100000'
+
+permissions:
+  contents: read
+
+jobs:
+  egress-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Run Cloud Egress & R2 2027 FinOps Guard
+        uses: pjrpjr/cloud-egress-finops-guard@v1
+        with:
+          egress-gb: ${{ inputs.egress-gb || '50000' }}
+          storage-gb: ${{ inputs.storage-gb || '100000' }}
