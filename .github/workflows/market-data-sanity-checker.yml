@@ -1,0 +1,33 @@
+name: Market Data Sanity Checker
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Create example OHLCV CSV
+        run: |
+          printf '%s\n' \
+            'date,open,high,low,close,volume' \
+            '2024-01-02,185.64,186.05,183.89,185.14,82488700' \
+            '2024-01-03,184.22,185.88,183.43,184.25,58414500' \
+            '2024-01-04,183.09,185.04,182.48,183.86,71983600' \
+            '2024-01-05,182.16,185.14,181.92,184.72,62303300' \
+            > "$RUNNER_TEMP/prices.csv"
+      - name: Check market data
+        id: mdsc
+        uses: pacocartones/market-data-sanity-checker@bad756fb2a17b8f220de020f72fa8c94c94e79bf # v1.12.1
+        with:
+          file: ${{ runner.temp }}/prices.csv
+          symbol: EXAMPLE
+          html: ${{ runner.temp }}/mdsc-report.html
+      - name: Print the score
+        env:
+          SCORE: ${{ steps.mdsc.outputs.score }}
+          CRITICAL: ${{ steps.mdsc.outputs.critical }}
+        run: echo "sanity_score=$SCORE critical=$CRITICAL"
