@@ -1,0 +1,16 @@
+name: MCP Wire Check
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/mcp-wire-check.yml
+
+jobs:
+  mcp-wire-check:
+    runs-on: ubuntu-latest
+    steps:
+    - name: Check MCP Streamable HTTP
+      uses: epistemedeus/mcp-wire-check@v0.1.0
+      with:
+        url: https://agents.samedaydesk.com/mcp
