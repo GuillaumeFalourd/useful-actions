@@ -315,6 +315,10 @@ This repository lists some useful generic Actions to use in your Github workflow
 
 [Wait on check](https://github.com/marketplace/actions/wait-on-check): Github Action to pause a workflow until a job in another workflow completes successfully.
 
+[![Webin MCP Guard](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/webin-mcp-guard.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/webin-mcp-guard.yml)
+
+[Webin MCP Guard](https://github.com/webinstudio-plugins/webin-mcp-guard): Zero-dependency GitHub Action to audit `mcp.json` / `claude_desktop_config.json` files for hardcoded API secrets, unpinned `npx`/`uvx` commands, shell wrappers, broad filesystem mounts, and LLM context token overhead with optional SARIF 2.1.0 output.
+
 [![Workflow Dispatch](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/workflow-dispatch.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/workflow-dispatch.yml) [![Workflow Dispatch Triggered](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/workflow-dispatch-triggerred.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/workflow-dispatch-triggerred.yml)
 
 [Workflow Dispatch](https://github.com/marketplace/actions/workflow-dispatch): Github Action to trigger another GitHub Actions workflow, using the `workflow_dispatch` event. The workflow must be configured for this event type `e.g. on: [workflow_dispatch]`. This allows you to chain workflows, the classic use case is have a CI build workflow, trigger a CD release/deploy workflow when it completes. Allowing you to maintain separate workflows for CI and CD, and pass data between them as required.
