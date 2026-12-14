@@ -1,0 +1,15 @@
+name: EAA WCAG Action
+
+on:
+  workflow_dispatch:
+
+jobs:
+  eaa-wcag-check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Run WCAG 2.2 AA & EAA accessibility check
+        uses: limbslayer5/eaa-wcag-action@v1
+        with:
+          url: 'https://example.com/'
+          fail-on: 'none'
+          format: 'markdown'
