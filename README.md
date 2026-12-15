@@ -109,6 +109,10 @@ This repository lists some useful generic Actions to use in your Github workflow
 
 [Close Pull Request](https://github.com/marketplace/actions/close-pull-request): Github Action to automatically close a pull request (for example if modifying _untouchable files_).
 
+[![Cloud Egress & R2 2027 FinOps Guard](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/cloud-egress-finops-guard.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/cloud-egress-finops-guard.yml)
+
+[Cloud Egress & R2 2027 FinOps Guard](https://github.com/pjrpjr/cloud-egress-finops-guard): Zero-dependency MIT GitHub Action to audit Terraform/Infracost plans for AWS/GCP egress taxes and Cloudflare R2 2027 (+23.3%) storage pricing vs Backblaze B2 using exact-Fraction arithmetic.
+
 [![Commit And Push](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/commit-and-push.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/commit-and-push.yml)
 
 [Commit And Push](https://github.com/marketplace/actions/git-commit-and-push): Github Action to commit and push new code to the repository.
