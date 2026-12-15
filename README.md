@@ -213,6 +213,10 @@ This repository lists some useful generic Actions to use in your Github workflow
 
 [GPT Review](https://github.com/marketplace/actions/chat-gpt-code-peer-review): Github Action enabling automatic code reviewing in your repository by sending the git diff patches between a head ref and a base ref to OpenAI's API for annotation using Chat GPT (needs [OpenAi API Key](https://www.maisieai.com/help/how-to-get-an-openai-api-key-for-chatgpt)).
 
+[![Hemmingway LLM Benchmark](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/hemmingway-bench.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/hemmingway-bench.yml)
+
+[Hemmingway LLM Benchmark](https://github.com/lukeckprobierts/hemmingway-bench-action): GitHub Action to benchmark Time-To-First-Token (TTFT), streaming latency, and tokens/sec (p50/p95) on any OpenAI-compatible LLM endpoint in CI with Markdown Job Summary tables.
+
 [![Issue AI Agent](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/issue-ai-agent.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/issue-ai-agent.yml)
 
 [Issue AI Agent](https://github.com/marketplace/issue-ai-agent): GitHub Action to auto-classify, label, and reply to issues using AI (Claude/OpenAI). Detects duplicates and handles follow-up comments. BYOK.
