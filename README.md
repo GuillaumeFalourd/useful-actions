@@ -57,6 +57,10 @@ This repository lists some useful generic Actions to use in your Github workflow
 
 [Assert command line output](https://github.com/marketplace/actions/assert-command-line-output): Github Action to assert / check a command line output.
 
+[![Backport Revert Alert](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/backport-revert-alert.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/backport-revert-alert.yml)
+
+[Backport Revert Alert](https://github.com/uniqueopensource/backport-revert-alert): Lists open and merged backports when a pull request reverts a fix.
+
 [![Auto Accept Collabs](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/auto-accept-collabs.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/auto-accept-collabs.yml)
 
 [Auto Accept Collabs](https://github.com/marketplace/actions/auto-accept-collabs): Github Action to accept automatically all collaboration invites. Useful for a bot account.
