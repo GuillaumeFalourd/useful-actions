@@ -221,6 +221,10 @@ This repository lists some useful generic Actions to use in your Github workflow
 
 [Manual Approval](https://github.com/marketplace/actions/manual-workflow-approval): Github Action to pause a workflow and require manual approval from **one or more** approvers before continuing.
 
+[![MCP Wire Check](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/mcp-wire-check.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/mcp-wire-check.yml)
+
+[MCP Wire Check](https://github.com/marketplace/actions/mcp-wire-check): GitHub Action to check an MCP Streamable HTTP endpoint. It sends initialize and tools/list, then checks the cursor and tool schemas. Pin `epistemedeus/mcp-wire-check@v0.1.0`.
+
 [![NHS Score Check](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/nhs-score-check.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/nhs-score-check.yml)
 
 [NHS Score Check](https://github.com/marketplace/actions/nhs-agentic-readiness-check): GitHub Action to fetch a site's agentic readiness score from [Not Human Search](https://nothumansearch.ai) and fail the build if it drops below a minimum threshold. Similar in spirit to Lighthouse CI, but for AI-agent signals (`llms.txt`, `ai-plugin.json`, OpenAPI, MCP server, schema.org, AI-aware `robots.txt`). Useful as a CI guardrail so a regression in agent-readable metadata gets caught before merge.
