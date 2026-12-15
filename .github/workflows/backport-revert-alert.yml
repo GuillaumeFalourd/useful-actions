@@ -1,0 +1,16 @@
+name: Backport Revert Alert
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, edited, reopened, synchronize, closed]
+permissions:
+  pull-requests: read
+jobs:
+  backports:
+    if: github.event.action != 'closed' || github.event.pull_request.merged
+    runs-on: ubuntu-latest
+    steps:
+      - uses: uniqueopensource/backport-revert-alert@v1.0.0
+        with:
+          # Replace these example branch names with your release branches.
+          release-branches: release/3.2, release/3.1, release/3.0
