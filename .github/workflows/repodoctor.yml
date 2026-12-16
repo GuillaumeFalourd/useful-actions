@@ -1,0 +1,22 @@
+name: RepoDoctor checkup
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  checkup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: Feynman-13/repo-doctor@v1
+        with:
+          html: repodoctor.html
+          markdown: repodoctor.md
+          badge: repodoctor-badge.svg
+          sarif: repodoctor.sarif
+          fail-under: '80'
