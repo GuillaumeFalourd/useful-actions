@@ -1,0 +1,20 @@
+name: CRAVigil EU CRA SBOM & KEV Check
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  cra-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+
+      - name: Run EU CRA SBOM, BSI TR-03183-2 & KEV/EUVD check
+        uses: zybric/cravigil-sbom-action@c60c47a99db117b0cb8ac0cad1d5102143265aab # v1.1.0
+        with:
+          fail-on-kev: 'false'

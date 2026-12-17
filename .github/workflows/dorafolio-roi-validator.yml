@@ -1,0 +1,21 @@
+name: DoraFolio EBA DORA RoI Validator
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  dora-roi-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+
+      - name: Validate sample EU DORA Register of Information package
+        uses: zybric/dorafolio-roi-action@1410b8076df40563c2e2b4757d3226db3b96b82d # v1.0.0
+        with:
+          use-sample: 'true'
+          fail-on-errors: 'false'
