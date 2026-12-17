@@ -129,6 +129,10 @@ This repository lists some useful generic Actions to use in your Github workflow
 
 [Create Pull Request](https://github.com/marketplace/actions/create-pull-request): GitHub Action to create a pull request for changes to your repository in the actions workspace.
 
+[![CRAVigil EU CRA SBOM & KEV Check](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/cravigil-sbom-check.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/cravigil-sbom-check.yml)
+
+[CRAVigil EU CRA SBOM & KEV Check](https://github.com/marketplace/actions/cravigil-eu-cra-sbom-kev-check): MIT-licensed GitHub Action that validates CycloneDX/SPDX SBOMs against BSI TR-03183-2 minimum elements and checks dependencies against CISA KEV, ENISA EUVD, and OSV.dev for EU Cyber Resilience Act Article 14 readiness.
+
 [![CSV Preflight](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/csv-preflight.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/csv-preflight.yml)
 
 [CSV Preflight](https://github.com/softpeanut/csv-preflight-action): GitHub Action to check one UTF-8 CSV for structural problems and save normalized output locally on the runner.
@@ -144,6 +148,10 @@ This repository lists some useful generic Actions to use in your Github workflow
 [![Debug](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/debug.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/debug.yml)
 
 [Debug](https://github.com/marketplace/actions/debug-action): GitHub Action to print the environment variables and the event payload. Useful for developing or debugging GitHub Actions.
+
+[![DoraFolio EBA DORA RoI Validator](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/dorafolio-roi-validator.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/dorafolio-roi-validator.yml)
+
+[DoraFolio EBA DORA RoI Validator](https://github.com/marketplace/actions/dorafolio-eba-dora-roi-validator): MIT-licensed offline GitHub Action that validates EU DORA Register of Information (ITS 2024/2956) xBRL-CSV packages against EBA DPM 4.0 rules (Error 103, 714, 808, R805, R807, B_05.02 ranks) with zero telemetry.
 
 [![Delete Artifacts](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/delete-artifact.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/delete-artifact.yml)
 
