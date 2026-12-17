@@ -177,6 +177,10 @@ This repository lists some useful generic Actions to use in your Github workflow
 
 [File Existence](https://github.com/marketplace/actions/file-existence): Github Action to check if files exists or not.
 
+[![First 14 KiB Check](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/first-14kb.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/first-14kb.yml)
+
+[First 14 KiB Check](https://github.com/singer0503/first-14kb-action): Zero-dependency GitHub Action to verify that `<title>`, canonical, `<h1>`, and main text fit within the initial 14 KiB TCP congestion window.
+
 [![First Interaction](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/first-interaction.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/first-interaction.yml)
 
 [First Interaction](https://github.com/marketplace/actions/first-interaction): Github Action to filter pull requests and issues from first-time contributors.
