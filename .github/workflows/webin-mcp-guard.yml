@@ -1,0 +1,18 @@
+name: Webin MCP Guard
+
+on:
+  workflow_dispatch:
+
+jobs:
+  mcp-config-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Audit MCP configs & estimate LLM token overhead
+        uses: webinstudio-plugins/webin-mcp-guard@v1
+        with:
+          path: '.'
+          fail-on: 'none'
+          sarif-file: 'webin-mcp-guard.sarif'
