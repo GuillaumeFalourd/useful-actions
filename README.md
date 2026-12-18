@@ -213,6 +213,10 @@ This repository lists some useful generic Actions to use in your Github workflow
 
 [GPT Review](https://github.com/marketplace/actions/chat-gpt-code-peer-review): Github Action enabling automatic code reviewing in your repository by sending the git diff patches between a head ref and a base ref to OpenAI's API for annotation using Chat GPT (needs [OpenAi API Key](https://www.maisieai.com/help/how-to-get-an-openai-api-key-for-chatgpt)).
 
+[![IndexGuard](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/indexguard.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/indexguard.yml)
+
+[IndexGuard](https://github.com/marketplace/actions/indexguard-seo-ai-bot-release-gate): GitHub Action to fail CI builds when deploys ship accidental `noindex` directives, `robots.txt` `Disallow: /` regressions, staging canonical leaks, or unintended AI-crawler blocks (`GPTBot`, `ClaudeBot`, `OAI-SearchBot`, `PerplexityBot`). Runs without secrets against the free endpoint under the MIT license.
+
 [![Issue AI Agent](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/issue-ai-agent.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/issue-ai-agent.yml)
 
 [Issue AI Agent](https://github.com/marketplace/issue-ai-agent): GitHub Action to auto-classify, label, and reply to issues using AI (Claude/OpenAI). Detects duplicates and handles follow-up comments. BYOK.
