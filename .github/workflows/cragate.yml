@@ -1,0 +1,18 @@
+name: CRAGate
+
+on:
+  workflow_dispatch:
+
+jobs:
+  cra-release-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Run CRAGate EU CRA & BSI TR-03183-2 check
+        uses: MikolajGolowski/cragate-action@v1
+        with:
+          path: '.'
+          fail-on-kev: 'true'
+          min-score: '0'
+          upload-sarif: 'true'
