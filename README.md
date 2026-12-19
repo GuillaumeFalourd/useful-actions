@@ -57,6 +57,10 @@ This repository lists some useful generic Actions to use in your Github workflow
 
 [Assert command line output](https://github.com/marketplace/actions/assert-command-line-output): Github Action to assert / check a command line output.
 
+[![AU ADM Policy Watch](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/au-adm-policy-watch.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/au-adm-policy-watch.yml)
+
+[AU ADM Policy Watch](https://github.com/jeremy665/au-adm-policy-watch): Zero-dependency MIT GitHub Action that monitors public Australian privacy policies for Privacy Act 1988 APP 1.7-1.9 automated decision-making (ADM) disclosure and human-review route diffs, with SHA-256 baseline snapshots and step summaries.
+
 [![Auto Accept Collabs](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/auto-accept-collabs.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/auto-accept-collabs.yml)
 
 [Auto Accept Collabs](https://github.com/marketplace/actions/auto-accept-collabs): Github Action to accept automatically all collaboration invites. Useful for a bot account.

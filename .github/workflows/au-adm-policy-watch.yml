@@ -1,0 +1,19 @@
+name: AU ADM Policy Watch
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check-adm-policies:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Watch public Australian privacy policies for ADM disclosure diffs
+        uses: jeremy665/au-adm-policy-watch@v1
+        with:
+          urls-file: 'examples/au-sample-urls.json'
+          baseline-file: 'snapshot.json'
+          fail-on-change: 'false'
+          write-summary: 'true'
