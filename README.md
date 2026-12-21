@@ -157,6 +157,10 @@ This repository lists some useful generic Actions to use in your Github workflow
 
 [DOS Verify Gate](https://github.com/anthony-chaudhary/dos-kernel/tree/master/verify-action): Github Action to fail a PR when a commit's message claims work its own diff doesn't contain (deterministic claim-vs-diff audit, abstains on commits with no checkable claim).
 
+[![EAA WCAG Action](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/eaa-wcag-action.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/eaa-wcag-action.yml)
+
+[EAA WCAG Action](https://github.com/limbslayer5/eaa-wcag-action): GitHub Action and CLI for checking static HTML builds or public URLs against 14 WCAG 2.2 AA and EU European Accessibility Act rules, with SARIF 2.1.0 and Markdown summary output. Runs on Node.js 20+ with zero third-party dependencies.
+
 [![Enforce PR labels](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/enforce-labels.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/enforce-labels.yml)
 
 [Enforce PR labels](https://github.com/marketplace/actions/enforce-pr-labels): GitHub Action to enforce assigning labels before merging PR's. Useful for generating automatic changelog and release notes with `github-release-notes`.
