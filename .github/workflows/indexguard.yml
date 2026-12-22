@@ -1,0 +1,15 @@
+name: IndexGuard
+
+on:
+  workflow_dispatch:
+
+jobs:
+  check-indexability:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check production URL indexability and AI-bot rules
+        uses: MikolajGolowski/indexguard-action@v1
+        with:
+          urls: 'https://example.com/'
+          fail_on_staging_leak: 'true'
+          fail_on_ai_bot_block: 'false'
