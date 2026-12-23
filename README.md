@@ -121,6 +121,10 @@ This repository lists some useful generic Actions to use in your Github workflow
 
 [Copycat](https://github.com/marketplace/actions/copycat-action): GitHub Action to copy files from your repository to another external repository. It is also possible to copy files from/to repository Wikis.
 
+[![CRAGate](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/cragate.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/cragate.yml)
+
+[CRAGate](https://github.com/marketplace/actions/cragate-eu-cra-bsi-tr-03183-2-release-gate): GitHub Action to validate CycloneDX/SPDX SBOMs against BSI TR-03183-2 v2.1.0, check OSV.dev and CISA KEV advisories, and write SARIF 2.1.0 output for EU Cyber Resilience Act (CRA) Art. 14 release readiness. Runs locally on the runner under the MIT license.
+
 [![Create JSON](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/create-json.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/create-json.yml)
 
 [Create JSON](https://github.com/marketplace/actions/create-json): GitHub Action to create a .json file dynamically on your workflow.
