@@ -293,6 +293,10 @@ This repository lists some useful generic Actions to use in your Github workflow
 
 [Skip duplicate](https://github.com/marketplace/actions/skip-duplicate-actions): GitHub Action to skip duplicate workflow-runs (after merges, pull requests or similar), skip concurrent or parallel workflow-runs for things that you do not want to run twice, skip ignored paths to speedup documentation-changes or similar, skip if paths not changed for something like directory-specific tests, cancel outdated workflow-runs after branch-pushes.
 
+[![Sophon PDF Redaction Audit](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/sophon-pdf-audit.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/sophon-pdf-audit.yml)
+
+[Sophon PDF Redaction Audit](https://github.com/Sophon-LLC/sophon-mcp): GitHub Action to audit repository PDFs locally (zero uploads, zero runtime dependencies) for fake black-box overlay redactions, residual DocInfo/XMP metadata, and incremental `%%EOF` save history, with optional OASIS SARIF 2.1.0 output for GitHub Code Scanning.
+
 [![Stale](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/stale.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/stale.yml)
 
 [Stale](https://github.com/marketplace/actions/close-stale-issues): GitHub Action to warn and then close issues and PRs that have had no activity for a specified amount of time.

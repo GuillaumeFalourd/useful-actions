@@ -1,0 +1,16 @@
+name: Sophon PDF Redaction Audit
+
+on:
+  workflow_dispatch:
+
+jobs:
+  pdf-redaction-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Audit repository PDFs locally (zero uploads)
+        uses: Sophon-LLC/sophon-mcp@v1.0.7
+        with:
+          paths: '.'
+          fail-on: 'high'
+          sarif-file: 'sophon-pdf-audit.sarif'
