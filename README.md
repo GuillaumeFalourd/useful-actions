@@ -153,6 +153,10 @@ This repository lists some useful generic Actions to use in your Github workflow
 
 [Deploy-Drift Guard](https://github.com/marketplace/actions/deploy-drift-guard): GitHub Action to catch silent deploy failures — CI says "deployed", but production is still serving an old commit. Compares the commit SHA that should be live against a SHA your live app reports about itself. No API tokens, no deploy platform credentials, no secrets required.
 
+[![DMARCPulse DNS & DMARC Check](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/dmarcpulse-dns-dmarc-check.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/dmarcpulse-dns-dmarc-check.yml)
+
+[DMARCPulse DNS & DMARC Check](https://github.com/marketplace/actions/dmarcpulse-dns-dmarc-check): GitHub Action to audit a domain's DMARC, SPF (including 10-lookup limit), DKIM, BIMI, and MX records in CI with zero API keys.
+
 [![DOS Verify Gate](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/dos-verify-gate.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/dos-verify-gate.yml)
 
 [DOS Verify Gate](https://github.com/anthony-chaudhary/dos-kernel/tree/master/verify-action): Github Action to fail a PR when a commit's message claims work its own diff doesn't contain (deterministic claim-vs-diff audit, abstains on commits with no checkable claim).

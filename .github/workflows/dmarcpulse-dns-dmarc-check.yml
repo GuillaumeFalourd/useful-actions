@@ -1,0 +1,18 @@
+name: DMARCPulse DNS & DMARC Check
+
+on:
+  workflow_dispatch:
+    inputs:
+      domain:
+        description: 'Domain to check for DMARC, SPF, DKIM, BIMI, and MX posture'
+        required: true
+        default: 'getdmarcpulse.com'
+
+jobs:
+  dmarc-check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Run DMARCPulse DNS & DMARC Check
+        uses: karimdjermoun-svg/dmarcpulse-cli@v0.1.0
+        with:
+          domain: ${{ github.event.inputs.domain || 'getdmarcpulse.com' }}
