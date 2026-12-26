@@ -1,0 +1,29 @@
+name: RunnerFuse
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  runnerfuse-preflight-demo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Run RunnerFuse preflight circuit breaker guard
+        id: runnerfuse
+        uses: NGrey9/runnerfuse/action@v1.0.0
+        with:
+          block-macos: 'true'
+          max-attempt: '5'
+          fail-open: 'false'
+          timeout-ms: '5000'
+
+      - name: Print RunnerFuse preflight decision
+        run: |
+          echo "### RunnerFuse Preflight Circuit Breaker Demo" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Allowed: ${{ steps.runnerfuse.outputs.allowed }}" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Circuit state: ${{ steps.runnerfuse.outputs.circuit-state }}" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Reason: ${{ steps.runnerfuse.outputs.reason }}" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Daily spend USD: ${{ steps.runnerfuse.outputs.daily-spend-usd }}" >> "$GITHUB_STEP_SUMMARY"
