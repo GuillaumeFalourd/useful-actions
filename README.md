@@ -343,6 +343,8 @@ This repository lists some useful generic Actions to use in your Github workflow
 
 _TODO_
 
+[RepoDoctor](https://github.com/Feynman-13/repo-doctor): GitHub Action and CLI that score repository health across docs, automation, testing, dependencies, security, activity and hygiene, with HTML/Markdown/JSON/SARIF reports and configurable CI thresholds.
+
 ***
 
 ## 🧐 How to create new actions
