@@ -331,6 +331,10 @@ This repository lists some useful generic Actions to use in your Github workflow
 
 [Hadolint](https://github.com/burdzwastaken/hadolint-action): Github Action to run Hadolint and reports violations given a Dockerfile within a repository on a pull request.
 
+[![MOTSELL Compose Migration Checklist](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/motsell-compose-migration-checklist.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/motsell-compose-migration-checklist.yml)
+
+[MOTSELL Compose Migration Checklist](https://github.com/marketplace/actions/motsell-compose-migration-checklist): Review normalized Docker Compose JSON for cues such as missing database mounts, host paths and published ports, without starting Docker. Findings are advisory by default.
+
 [![Phonito](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/phonito.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/phonito.yml)
 
 [Phonito](https://github.com/marketplace/actions/docker-vulnerability-scan-with-phonito-security): Github Action to automate scanning Docker images for OS & library vulnerabilities. Need a free Phonito Security account at [https://phonito.io](https://phonito.io).
