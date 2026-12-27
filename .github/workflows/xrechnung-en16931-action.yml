@@ -1,0 +1,138 @@
+name: XRechnung EN 16931 Validator
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-xrechnung-demo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Prepare synthetic XRechnung 3.0.2 invoice (CC0-1.0)
+        run: |
+          mkdir -p .xrechnung-demo
+          cat <<'EOF' > .xrechnung-demo/valid.xml
+            <?xml version="1.0" encoding="UTF-8"?>
+            <ubl:Invoice xmlns:ubl="urn:oasis:names:specification:ubl:schema:xsd:Invoice-2"
+                         xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2"
+                         xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2">
+              <cbc:CustomizationID>urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_3.0</cbc:CustomizationID>
+              <cbc:ProfileID>urn:fdc:peppol.eu:2017:poacc:billing:01:1.0</cbc:ProfileID>
+              <cbc:ID>SYN-2026-0001</cbc:ID>
+              <cbc:IssueDate>2026-12-25</cbc:IssueDate>
+              <cbc:DueDate>2027-01-24</cbc:DueDate>
+              <cbc:InvoiceTypeCode>380</cbc:InvoiceTypeCode>
+              <cbc:Note>SYNTHETISCHE TESTDATEN - KEINE ECHTE RECHNUNG</cbc:Note>
+              <cbc:DocumentCurrencyCode>EUR</cbc:DocumentCurrencyCode>
+              <cbc:BuyerReference>0000-00000-98</cbc:BuyerReference>
+              <cac:AccountingSupplierParty>
+                <cac:Party>
+                  <cbc:EndpointID schemeID="EM">rechnung@musterwerk.invalid</cbc:EndpointID>
+                  <cac:PostalAddress>
+                    <cbc:StreetName>Testweg 1</cbc:StreetName>
+                    <cbc:CityName>Musterstadt</cbc:CityName>
+                    <cbc:PostalZone>10115</cbc:PostalZone>
+                    <cac:Country>
+                      <cbc:IdentificationCode>DE</cbc:IdentificationCode>
+                    </cac:Country>
+                  </cac:PostalAddress>
+                  <cac:PartyTaxScheme>
+                    <cbc:CompanyID>DE000000003</cbc:CompanyID>
+                    <cac:TaxScheme>
+                      <cbc:ID>VAT</cbc:ID>
+                    </cac:TaxScheme>
+                  </cac:PartyTaxScheme>
+                  <cac:PartyLegalEntity>
+                    <cbc:RegistrationName>Musterwerk GmbH (Synthetischer Testdatensatz)</cbc:RegistrationName>
+                  </cac:PartyLegalEntity>
+                  <cac:Contact>
+                    <cbc:Name>Max Mustermann</cbc:Name>
+                    <cbc:Telephone>+49 30 0000000</cbc:Telephone>
+                    <cbc:ElectronicMail>rechnung@musterwerk.invalid</cbc:ElectronicMail>
+                  </cac:Contact>
+                </cac:Party>
+              </cac:AccountingSupplierParty>
+              <cac:AccountingCustomerParty>
+                <cac:Party>
+                  <cbc:EndpointID schemeID="EM">einkauf@beispiel.invalid</cbc:EndpointID>
+                  <cac:PostalAddress>
+                    <cbc:StreetName>Beispielallee 2</cbc:StreetName>
+                    <cbc:CityName>Beispielstadt</cbc:CityName>
+                    <cbc:PostalZone>20095</cbc:PostalZone>
+                    <cac:Country>
+                      <cbc:IdentificationCode>DE</cbc:IdentificationCode>
+                    </cac:Country>
+                  </cac:PostalAddress>
+                  <cac:PartyLegalEntity>
+                    <cbc:RegistrationName>Beispiel AG (Synthetischer Testdatensatz)</cbc:RegistrationName>
+                  </cac:PartyLegalEntity>
+                </cac:Party>
+              </cac:AccountingCustomerParty>
+              <cac:PaymentMeans>
+                <cbc:PaymentMeansCode>58</cbc:PaymentMeansCode>
+                <cac:PayeeFinancialAccount>
+                  <cbc:ID>DE36000000000000000000</cbc:ID>
+                </cac:PayeeFinancialAccount>
+              </cac:PaymentMeans>
+              <cac:PaymentTerms>
+                <cbc:Note>Zahlbar innerhalb von 30 Tagen ohne Abzug.</cbc:Note>
+              </cac:PaymentTerms>
+              <cac:TaxTotal>
+                <cbc:TaxAmount currencyID="EUR">38.00</cbc:TaxAmount>
+                <cac:TaxSubtotal>
+                  <cbc:TaxableAmount currencyID="EUR">200.00</cbc:TaxableAmount>
+                  <cbc:TaxAmount currencyID="EUR">38.00</cbc:TaxAmount>
+                  <cac:TaxCategory>
+                    <cbc:ID>S</cbc:ID>
+                    <cbc:Percent>19.00</cbc:Percent>
+                    <cac:TaxScheme>
+                      <cbc:ID>VAT</cbc:ID>
+                    </cac:TaxScheme>
+                  </cac:TaxCategory>
+                </cac:TaxSubtotal>
+              </cac:TaxTotal>
+              <cac:LegalMonetaryTotal>
+                <cbc:LineExtensionAmount currencyID="EUR">200.00</cbc:LineExtensionAmount>
+                <cbc:TaxExclusiveAmount currencyID="EUR">200.00</cbc:TaxExclusiveAmount>
+                <cbc:TaxInclusiveAmount currencyID="EUR">238.00</cbc:TaxInclusiveAmount>
+                <cbc:PayableAmount currencyID="EUR">238.00</cbc:PayableAmount>
+              </cac:LegalMonetaryTotal>
+              <cac:InvoiceLine>
+                <cbc:ID>1</cbc:ID>
+                <cbc:InvoicedQuantity unitCode="H87">2</cbc:InvoicedQuantity>
+                <cbc:LineExtensionAmount currencyID="EUR">200.00</cbc:LineExtensionAmount>
+                <cac:Item>
+                  <cbc:Name>Synthetischer Wartungsartikel</cbc:Name>
+                  <cac:ClassifiedTaxCategory>
+                    <cbc:ID>S</cbc:ID>
+                    <cbc:Percent>19.00</cbc:Percent>
+                    <cac:TaxScheme>
+                      <cbc:ID>VAT</cbc:ID>
+                    </cac:TaxScheme>
+                  </cac:ClassifiedTaxCategory>
+                </cac:Item>
+                <cac:Price>
+                  <cbc:PriceAmount currencyID="EUR">100.00</cbc:PriceAmount>
+                </cac:Price>
+              </cac:InvoiceLine>
+            </ubl:Invoice>
+          EOF
+
+      - name: Validate XRechnung 3.0.2 invoice (zero-egress)
+        id: validate
+        uses: Liebreich-Software/xrechnung-en16931-action@v1
+        with:
+          files: '.xrechnung-demo/*.xml'
+          profile: 'xrechnung-3.0'
+          fail-on-error: 'true'
+          sarif-path: ''
+          report-path: 'xrechnung-en16931-report.json'
+
+      - name: Print validation summary
+        run: |
+          echo "valid=${{ steps.validate.outputs.valid }}"
+          echo "files-checked=${{ steps.validate.outputs.files_checked }}"
+          echo "error-count=${{ steps.validate.outputs.error_count }}"
