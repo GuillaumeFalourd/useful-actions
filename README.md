@@ -321,7 +321,7 @@ This repository lists some useful generic Actions to use in your Github workflow
 
 [![XRechnung & EN 16931 Validator](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/xrechnung-en16931-action.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/xrechnung-en16931-action.yml)
 
-[XRechnung & EN 16931 E-Invoice Validator](https://github.com/Liebreich-Software/xrechnung-en16931-action): Zero-egress GitHub Action (MIT, Python stdlib, no Java) to validate German XRechnung 3.0, ZUGFeRD 2.3 / Factur-X PDFs, and EU EN 16931 invoices in CI with deterministic exit codes, JSON, and SARIF 2.1.0 output.
+[XRechnung & EN 16931 E-Invoice Validator](https://github.com/Liebreich-Software/xrechnung-en16931-action): GitHub Action (MIT, Python stdlib, no Java; zero-egress by default when `release-gate-api-key` is unset) running local CI pre-checks for German XRechnung 3.0, ZUGFeRD 2.3 / Factur-X PDFs, and EU EN 16931 invoices with deterministic exit codes, JSON, and SARIF 2.1.0 output (full KoSIT Schematron requires a separate service).
 
 ***
 
