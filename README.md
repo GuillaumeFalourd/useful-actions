@@ -319,6 +319,10 @@ This repository lists some useful generic Actions to use in your Github workflow
 
 [Workflow Dispatch](https://github.com/marketplace/actions/workflow-dispatch): Github Action to trigger another GitHub Actions workflow, using the `workflow_dispatch` event. The workflow must be configured for this event type `e.g. on: [workflow_dispatch]`. This allows you to chain workflows, the classic use case is have a CI build workflow, trigger a CD release/deploy workflow when it completes. Allowing you to maintain separate workflows for CI and CD, and pass data between them as required.
 
+[![XRechnung & EN 16931 Validator](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/xrechnung-en16931-action.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/xrechnung-en16931-action.yml)
+
+[XRechnung & EN 16931 E-Invoice Validator](https://github.com/Liebreich-Software/xrechnung-en16931-action): Zero-egress GitHub Action (MIT, Python stdlib, no Java) to validate German XRechnung 3.0, ZUGFeRD 2.3 / Factur-X PDFs, and EU EN 16931 invoices in CI with deterministic exit codes, JSON, and SARIF 2.1.0 output.
+
 ***
 
 ## 🐳 Docker Actions
