@@ -289,6 +289,10 @@ This repository lists some useful generic Actions to use in your Github workflow
 
 <img width="731" alt="Example" src="https://user-images.githubusercontent.com/22433243/114315936-ac0b4d00-9ad7-11eb-8841-4e61b75b44ed.png">
 
+[![ShipGuard Action](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/shipguard-action.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/shipguard-action.yml)
+
+[ShipGuard Action](https://github.com/Sa7cez/shipguard-action): Deterministic 23-check launch-hygiene audit for GitHub Actions: inspects a public HTTPS URL, scores it from 0 to 10, writes a Step Summary, and optionally posts one idempotent PR comment.
+
 [![Skip duplicate](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/skip-duplicate.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/skip-duplicate.yml)
 
 [Skip duplicate](https://github.com/marketplace/actions/skip-duplicate-actions): GitHub Action to skip duplicate workflow-runs (after merges, pull requests or similar), skip concurrent or parallel workflow-runs for things that you do not want to run twice, skip ignored paths to speedup documentation-changes or similar, skip if paths not changed for something like directory-specific tests, cancel outdated workflow-runs after branch-pushes.
