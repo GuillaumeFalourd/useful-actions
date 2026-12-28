@@ -1,0 +1,19 @@
+name: Pick a free Mac
+
+on: [workflow_dispatch]
+
+jobs:
+  pick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    outputs:
+      mac: ${{ steps.pick.outputs.mac }}
+      why: ${{ steps.pick.outputs.why }}
+    steps:
+      - id: pick
+        uses: Meridian-15/pick-a-free-mac@v1
+        with:
+          macs: macos-latest, macos-26-intel
+      - run: |
+          echo "Picked runner: ${{ steps.pick.outputs.mac }}"
+          echo "Reason: ${{ steps.pick.outputs.why }}"

@@ -237,6 +237,10 @@ This repository lists some useful generic Actions to use in your Github workflow
 
 [Paths Filter](https://github.com/marketplace/actions/paths-changes-filter): Github Action that enables conditional execution of workflow steps and jobs, based on the files modified by pull request, on a feature branch, or by the recently pushed commits.
 
+[![Pick a free Mac](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/pick-a-free-mac.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/pick-a-free-mac.yml)
+
+[Pick a free Mac](https://github.com/marketplace/actions/pick-a-free-mac): GitHub Action that compares recent GitHub Actions macOS runner queue wait times across Apple silicon, Intel, and optional self-hosted runners and outputs the fastest `runs-on` label from your allowed list.
+
 [![Pull Request](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/pull-request.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/pull-request.yml)
 
 [Pull Request](https://github.com/marketplace/actions/github-pull-request-action): GitHub Action to create pull requests automatically.
