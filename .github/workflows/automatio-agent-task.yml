@@ -1,0 +1,25 @@
+name: Automatio agent task
+
+on:
+  workflow_dispatch:
+    inputs:
+      goal:
+        description: What the agent should do
+        required: true
+        default: Find what changed in the latest Node.js release and list the breaking changes with links.
+
+jobs:
+  agent:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Hand the task to the agent
+        id: agent
+        uses: automatio-co/automatio-action@v1
+        with:
+          api-key: ${{ secrets.AUTOMATIO_API_KEY }}
+          goal: ${{ github.event.inputs.goal }}
+
+      - name: Print the answer
+        run: echo "$RESULT"
+        env:
+          RESULT: ${{ steps.agent.outputs.result }}
