@@ -121,6 +121,10 @@ This repository lists some useful generic Actions to use in your Github workflow
 
 [Copycat](https://github.com/marketplace/actions/copycat-action): GitHub Action to copy files from your repository to another external repository. It is also possible to copy files from/to repository Wikis.
 
+[![CoverWhy Coverage Diff](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/coverwhy-coverage-diff.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/coverwhy-coverage-diff.yml)
+
+[CoverWhy Coverage Diff](https://github.com/marketplace/actions/coverwhy-coverage-diff): GitHub Action to explain changes between existing coverage reports, including higher percentages caused by fewer measured statements or lines.
+
 [![Create JSON](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/create-json.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/create-json.yml)
 
 [Create JSON](https://github.com/marketplace/actions/create-json): GitHub Action to create a .json file dynamically on your workflow.
