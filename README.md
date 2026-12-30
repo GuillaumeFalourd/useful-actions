@@ -279,6 +279,10 @@ This repository lists some useful generic Actions to use in your Github workflow
 
 [Retry Action](https://github.com/marketplace/actions/retry-action): GitHub Action to rerun another GitHub Actions and commands.
 
+[![RunnerFuse](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/runnerfuse-demo.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/runnerfuse-demo.yml)
+
+[RunnerFuse](https://github.com/NGrey9/runnerfuse): Zero-dependency preflight circuit breaker GitHub Action that stops runaway AI coding agent CI retry loops, blocks disallowed 10x macOS runners, and guards against workflow spend overruns before heavy jobs execute.
+
 [![Scrape Diagnose](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/scrape-diagnose.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/scrape-diagnose.yml)
 
 [Scrape Diagnose](https://github.com/sanjayamaharjancodes/scrape-diagnose): GitHub Action to diagnose blocked, challenged, empty, or incomplete public-page fetches.
