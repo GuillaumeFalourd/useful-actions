@@ -1,0 +1,16 @@
+name: BloodSugar Release
+
+# Manual-only example: runs the BloodSugar action against a checkout.
+# In a real Blood project, `npx bloodsugar init` writes bloodsugar.toml and
+# .github/workflows/release.yml for you; this file mirrors what that does.
+on: [workflow_dispatch]
+
+jobs:
+  bloodsugar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check the release config
+        uses: z99wE/BloodSugar@v0.1.1
+        with:
+          command: check

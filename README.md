@@ -81,6 +81,8 @@ This repository lists some useful generic Actions to use in your Github workflow
 
 [Automation Integration Preflight](https://github.com/tinyopsstudio/automation-integration-preflight-action): GitHub Action to check a public page for bounded automation-readiness evidence and save a structured JSON report.
 
+[BloodSugar Release](https://github.com/marketplace/actions/bloodsugar-release): GitHub Action and reusable workflow that turns one git tag into cross-platform builds of a Blood program, published to npm, Homebrew, Scoop and checksum-verified installers.
+
 [![Branch Names](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/branch-names.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/branch-names.yml)
 
 [Branch Names](https://github.com/marketplace/actions/branch-names): Github Action to get branch or tag information without the `/ref/*` prefix.
