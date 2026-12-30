@@ -397,3 +397,5 @@ Would like to contribute to the repository? Here are the [guidelines](CONTRIBUTI
 </a>
 
 (Made with [contributors-img](https://contrib.rocks))
+
+- [z99wE/bloodvessel-action](https://github.com/z99wE/bloodvessel-action) - GitHub Action wrapping BloodVessel to verify OCI image artifacts/layers by SHA-256 digest + size in CI.
