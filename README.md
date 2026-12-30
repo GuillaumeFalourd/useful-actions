@@ -121,6 +121,10 @@ This repository lists some useful generic Actions to use in your Github workflow
 
 [Copycat](https://github.com/marketplace/actions/copycat-action): GitHub Action to copy files from your repository to another external repository. It is also possible to copy files from/to repository Wikis.
 
+[![CRAGuard](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/craguard-demo.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/craguard-demo.yml)
+
+[CRAGuard](https://github.com/NGrey9/craguard): Zero-dependency GitHub Action that generates CycloneDX 1.6 SBOMs and OpenVEX v0.2.0 documents, checks OSV/CISA-KEV advisories for EU CRA Article 14 24h ENISA reporting deadlines, and optionally uploads release snapshots to CRAGuard Hub.
+
 [![Create JSON](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/create-json.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/create-json.yml)
 
 [Create JSON](https://github.com/marketplace/actions/create-json): GitHub Action to create a .json file dynamically on your workflow.

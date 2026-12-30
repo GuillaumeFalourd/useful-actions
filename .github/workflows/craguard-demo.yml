@@ -1,0 +1,46 @@
+name: CRAGuard
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  craguard-sbom-vex-demo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Prepare minimal sample lockfile for demo scan
+        run: |
+          mkdir -p .craguard-demo
+          printf 'requests==2.32.3\nurllib3==2.2.3\n' > .craguard-demo/requirements.txt
+
+      - name: Generate CycloneDX 1.6 SBOM and OpenVEX v0.2.0 with CRAGuard
+        id: craguard
+        uses: NGrey9/craguard/action@v1.0.0
+        with:
+          target-path: .craguard-demo
+          sbom-out: .craguard-demo/craguard-sbom.cdx.json
+          vex-out: .craguard-demo/craguard-vex.openvex.json
+          release-tag: v1.0.0-demo
+          fail-on-exploited: 'true'
+
+      - name: Print CRAGuard compliance summary
+        run: |
+          echo "### CRAGuard EU CRA Article 14 Demo" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Components scanned: ${{ steps.craguard.outputs.components-count }}" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Exploited KEV matches: ${{ steps.craguard.outputs.exploited-count }}" >> "$GITHUB_STEP_SUMMARY"
+          echo "- 24h ENISA reporting required: ${{ steps.craguard.outputs.enisa-24h-required }}" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Compliance status: ${{ steps.craguard.outputs.compliance-status }}" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload CycloneDX SBOM and OpenVEX artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: craguard-sbom-vex-demo
+          path: |
+            .craguard-demo/craguard-sbom.cdx.json
+            .craguard-demo/craguard-vex.openvex.json
