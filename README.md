@@ -5,6 +5,7 @@
 This repository lists some useful generic Actions to use in your Github workflows and repositories.
 
 ## Summary
+- [z99wE/bloodvessel-action](https://github.com/z99wE/bloodvessel-action) - GitHub Action wrapping BloodVessel to verify OCI image artifacts/layers by SHA-256 digest + size in CI.
 
 - [Good to Know](https://github.com/GuillaumeFalourd/useful-actions#-good-to-know)
 - [Useful Actions](https://github.com/GuillaumeFalourd/useful-actions#-useful-actions)
@@ -397,3 +398,5 @@ Would like to contribute to the repository? Here are the [guidelines](CONTRIBUTI
 </a>
 
 (Made with [contributors-img](https://contrib.rocks))
+
+- [z99wE/bloodvessel-action](https://github.com/z99wE/bloodvessel-action) - GitHub Action wrapping BloodVessel to verify OCI image artifacts/layers by SHA-256 digest + size in CI.
