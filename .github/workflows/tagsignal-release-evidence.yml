@@ -1,0 +1,36 @@
+name: TagSignal release evidence
+
+on:
+  workflow_dispatch:
+    inputs:
+      repository:
+        description: Public repository in owner/name form
+        required: true
+        default: cli/cli
+      tag:
+        description: Release tag to inspect
+        required: true
+        default: v2.108.0
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  evidence:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: forrestsweet/tagsignal@v0.2.0
+        with:
+          repository: ${{ inputs.repository }}
+          tag: ${{ inputs.tag }}
+          output: tagsignal.svg
+          evidence-output: tagsignal-evidence.json
+          require-success: "true"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tagsignal-evidence
+          path: |
+            tagsignal.svg
+            tagsignal-evidence.json
