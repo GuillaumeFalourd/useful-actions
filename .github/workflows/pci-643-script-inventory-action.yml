@@ -1,0 +1,26 @@
+name: PCI 6.4.3 Script Inventory Action
+
+on:
+  workflow_dispatch:
+    inputs:
+      urls:
+        description: "Comma-separated public URLs to audit"
+        required: false
+        default: "https://example.com"
+
+permissions:
+  contents: read
+
+jobs:
+  pci-script-inventory:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Run PCI 6.4.3 & 11.6.1 Script Inventory Action
+        uses: kkhomej33-netizen/pci-643-script-inventory-action@v1
+        with:
+          urls: ${{ inputs.urls || 'https://example.com' }}
+          baseline: /tmp/pci-baseline-demo.json
+          write-baseline: "true"
+          fail-on-drift: "false"
+          fail-on-missing-sri: "false"
+          dry-run: "true"
