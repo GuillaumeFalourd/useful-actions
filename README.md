@@ -237,6 +237,10 @@ This repository lists some useful generic Actions to use in your Github workflow
 
 [Paths Filter](https://github.com/marketplace/actions/paths-changes-filter): Github Action that enables conditional execution of workflow steps and jobs, based on the files modified by pull request, on a feature branch, or by the recently pushed commits.
 
+[![PCI 6.4.3 Script Inventory Action](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/pci-643-script-inventory-action.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/pci-643-script-inventory-action.yml)
+
+[PCI 6.4.3 Script Inventory Action](https://github.com/kkhomej33-netizen/pci-643-script-inventory-action): Zero-dependency Python GitHub Action to audit checkout script inventories, SRI integrity, inline SHA-384 hashes, and CSP/security headers against a committed JSON baseline.
+
 [![Pull Request](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/pull-request.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/pull-request.yml)
 
 [Pull Request](https://github.com/marketplace/actions/github-pull-request-action): GitHub Action to create pull requests automatically.
