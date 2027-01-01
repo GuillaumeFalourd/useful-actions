@@ -1,0 +1,48 @@
+name: CoverWhy Coverage Diff
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  explain:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Create the bundled Go example reports
+        shell: bash
+        run: |
+          cat > base.out <<'EOF'
+          mode: set
+          app/api/api.go:1.1,2.2 8 1
+          app/api/api.go:3.1,4.2 2 0
+          app/db/db.go:1.1,2.2 10 0
+          EOF
+          cat > head.out <<'EOF'
+          mode: set
+          app/api/api.go:1.1,2.2 8 1
+          app/api/api.go:3.1,4.2 2 0
+          EOF
+      - name: Explain the coverage change
+        id: coverwhy
+        uses: shoubhitroy-create/coverwhy@7c06e37141d3890e4bc4a6b336314a750ff4a35e # v0.8.0 source
+        with:
+          base: base.out
+          head: head.out
+          format: go
+      - name: Check the demonstration
+        shell: bash
+        env:
+          SCOPE_CHANGED: ${{ steps.coverwhy.outputs.scope-changed }}
+          BEFORE_PCT: ${{ steps.coverwhy.outputs.before-pct }}
+          AFTER_PCT: ${{ steps.coverwhy.outputs.after-pct }}
+        run: |
+          python3 - <<'PY'
+          import os
+          from decimal import Decimal
+          assert os.environ["SCOPE_CHANGED"] == "true"
+          assert Decimal(os.environ["BEFORE_PCT"]) == Decimal(40)
+          assert Decimal(os.environ["AFTER_PCT"]) == Decimal(80)
+          PY
