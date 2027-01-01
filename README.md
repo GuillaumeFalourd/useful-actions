@@ -311,6 +311,10 @@ This repository lists some useful generic Actions to use in your Github workflow
 
 [Download Artifact](https://github.com/marketplace/actions/download-a-build-artifact): Github Action to download artifacts from your build ([example](https://docs.github.com/en/actions/guides/storing-workflow-data-as-artifacts#passing-data-between-jobs-in-a-workflow)).
 
+[![Upload to FileFeed](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/upload-to-filefeed.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/upload-to-filefeed.yml)
+
+[Upload to FileFeed](https://github.com/filefeed/upload-action): GitHub Action to upload files from a workflow to a hosted SFTP folder, where a client picks them up.
+
 [![Wait on check](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/wait-on-check.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/wait-on-check.yml)
 
 [Wait on check](https://github.com/marketplace/actions/wait-on-check): Github Action to pause a workflow until a job in another workflow completes successfully.

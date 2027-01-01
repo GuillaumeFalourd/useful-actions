@@ -1,0 +1,24 @@
+name: Upload to FileFeed
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Create example CSV
+        run: |
+          mkdir -p out
+          printf '%s\n' 'sku,title,price' 'A-1,Blue mug,12.00' > out/example.csv
+      - name: Upload to the SFTP folder of a client
+        uses: filefeed/upload-action@v1
+        with:
+          api-key: ${{ secrets.FILEFEED_API_KEY }}
+          connection-id: ${{ vars.FILEFEED_CONNECTION_ID }}
+          files: out/*.csv
+          path: exports
+          overwrite: true
