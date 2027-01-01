@@ -1,0 +1,20 @@
+name: MCP Certify
+
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: Remote MCP server to check
+        required: true
+        default: https://nest.scales.baby/mcp
+
+permissions: {}
+
+jobs:
+  mcp-certify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check the MCP server
+        uses: scales-baby/mcp-certify-action@v1
+        with:
+          url: ${{ inputs.url }}
