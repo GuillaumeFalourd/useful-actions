@@ -77,6 +77,10 @@ This repository lists some useful generic Actions to use in your Github workflow
 
 [Auto Merge](https://github.com/marketplace/actions/merge-pull-requests): GitHub Action to automatically merge pull requests when they are ready (`automerged` label).
 
+[![Automatio agent task](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/automatio-agent-task.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/automatio-agent-task.yml)
+
+[Automatio agent task](https://github.com/automatio-co/automatio-action): GitHub Action to hand a task to an AI agent that can search the web and read pages, and use its answer in the workflow.
+
 [![Automation Integration Preflight](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/automation-integration-preflight.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/automation-integration-preflight.yml)
 
 [Automation Integration Preflight](https://github.com/tinyopsstudio/automation-integration-preflight-action): GitHub Action to check a public page for bounded automation-readiness evidence and save a structured JSON report.
