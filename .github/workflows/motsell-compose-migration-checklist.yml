@@ -1,0 +1,23 @@
+name: MOTSELL Compose Migration Checklist
+
+'on': workflow_dispatch
+
+permissions: {}
+
+jobs:
+  review-synthetic-compose:
+    if: ${{ github.repository == 'GuillaumeFalourd/useful-actions' && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Create a synthetic normalized Compose file
+        shell: bash
+        run: |
+          set -o noclobber
+          printf '%s\n' '{"services":{"database":{"image":"postgres:17"}}}' > compose-check-example.json
+
+      - name: Review the missing database mount (advisory)
+        uses: motsell/compose-check@fcf9bf525e51b9124505955428ed2abf9e10eb1e # v0.2.0
+        with:
+          json_file: compose-check-example.json
+          fail_on_important: 'false'
