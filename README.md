@@ -305,6 +305,10 @@ This repository lists some useful generic Actions to use in your Github workflow
 
 [Super Linter](https://github.com/marketplace/actions/super-linter): Github Action to help validate your source code.
 
+[![TagSignal release evidence](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/tagsignal-release-evidence.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/tagsignal-release-evidence.yml)
+
+[TagSignal](https://github.com/forrestsweet/tagsignal): GitHub Action to build a compact SVG and JSON evidence snapshot for a public GitHub release, reporting the resolved commit and tag, commit signature status, latest workflow attempt per workflow, and release asset SHA-256 digest presence without executing repository code or downloading assets.
+
 [![Upload & Download Artifacts](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/upload-download-artifacts.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/upload-download-artifacts.yml)
 
 [Upload Artifact](https://github.com/marketplace/actions/upload-a-build-artifact): Github Action to share data between jobs and store data once a workflow is complete  ([example](https://docs.github.com/en/actions/guides/storing-workflow-data-as-artifacts#passing-data-between-jobs-in-a-workflow)).
