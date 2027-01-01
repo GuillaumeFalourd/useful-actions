@@ -237,6 +237,10 @@ This repository lists some useful generic Actions to use in your Github workflow
 
 [Paths Filter](https://github.com/marketplace/actions/paths-changes-filter): Github Action that enables conditional execution of workflow steps and jobs, based on the files modified by pull request, on a feature branch, or by the recently pushed commits.
 
+[![PQC-Radar](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/pqc-radar.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/pqc-radar.yml)
+
+[PQC-Radar](https://github.com/R7lab/pqc-radar): Zero-dependency composite GitHub Action to gate CI on RFC 8446 5-group Post-Quantum TLS 1.3 (ML-KEM / CNSA 2.0) readiness, leaf certificate expiry, SSH KEXINIT, and static HNDL crypto exposure, with a Markdown summary in `$GITHUB_STEP_SUMMARY`. No API keys or secrets required.
+
 [![Pull Request](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/pull-request.yml/badge.svg)](https://github.com/GuillaumeFalourd/useful-actions/actions/workflows/pull-request.yml)
 
 [Pull Request](https://github.com/marketplace/actions/github-pull-request-action): GitHub Action to create pull requests automatically.
