@@ -1,0 +1,15 @@
+name: First 14 KiB Check
+
+on:
+  workflow_dispatch:
+
+jobs:
+  first-14kb:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check First 14 KiB HTML window
+        uses: singer0503/first-14kb-action@v1
+        with:
+          url: https://secu.tools
+          fail-on: fail
+          comment-pr: 'false'
